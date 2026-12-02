@@ -29,6 +29,7 @@ public class RemoveDuplicatesSortedArray {
 
 	public static int removeDuplicates(int[] nums) {
 		int insertIndex = 1;
+	
 		
 		for(int i = 1; i < nums.length; i++) {
 			if(nums[i-1] != nums[i]) {
