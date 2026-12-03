@@ -1,5 +1,7 @@
 package leetCode;
 
+import java.util.*;
+
 /**
  * 26. Remove Duplicates from Sorted Array
  * Algorithm
@@ -24,7 +26,7 @@ public class RemoveDuplicatesSortedArray {
 	public static void main(String[] args) {
 		int[] nums = {0,0,1,1,2,3,3,4,4};
 		
-		System.out.println("Unique numbers: " + removeDuplicates(nums));
+		System.out.println("Unique numbers: " + remove(nums));
 	}
 
 	public static int removeDuplicates(int[] nums) {
@@ -39,5 +41,21 @@ public class RemoveDuplicatesSortedArray {
 		}
 
 		return insertIndex;
+	}
+	
+	/**
+	 * Using set
+	 * 
+	 * @param nums
+	 * @return
+	 */
+	private static int remove(int[] nums) {
+		Set<Integer> numSet = new HashSet<>();
+		
+		for(int num : nums) {
+			numSet.add(num);
+		}
+		
+		return numSet.size();
 	}
 }
